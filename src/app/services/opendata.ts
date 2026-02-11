@@ -33,4 +33,11 @@ export interface Feature{
 export interface Properties{
   id:string;
   name:string;
+  address:string;
+  location:Location;
+}
+
+export interface Location{
+  municipality:string;
+  county:string;
 }
