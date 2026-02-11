@@ -8,7 +8,7 @@
     <tbody>
         @for(station of stations();track station.id){
             <tr>
-                <td>{{station.id}}</td>
+                <td><a routerLink="/air_stations/{{station.id}}">{{station.id}}</a></td>
                 <td>{{station.name}}</td>
             </tr>
         }
